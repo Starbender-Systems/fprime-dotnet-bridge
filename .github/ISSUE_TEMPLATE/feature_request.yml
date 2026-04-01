@@ -1,0 +1,29 @@
+name: Feature request
+description: Propose a feature or enhancement for maintainer review.
+title: "[Feature]: "
+labels:
+  - triage
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: What do you want the project to do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and impact
+      description: Describe expected scope, affected areas, and any tradeoffs.
