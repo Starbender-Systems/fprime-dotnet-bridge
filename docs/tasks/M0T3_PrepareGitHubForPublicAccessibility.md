@@ -5,7 +5,7 @@
 - Task ID: `0.3`
 - Title: `Prepare GitHub for Public Accessibility`
 - Milestone: `0 - Foundation and Project Scaffolding`
-- Status: `in progress`
+- Status: `complete`
 - Priority: `high`
 - Owner:
 - Reviewers:
@@ -73,8 +73,8 @@ Related tasks:
 - [x] Add a pull request template
 - [x] Update `README.md` with contributor guidance links
 - [x] Create initial issue workflow labels on GitHub
-- [ ] Review whether additional issue forms or discussion guidance are needed before making the repo public
-- [ ] Record any remaining GitHub policy gaps that require manual maintainer enforcement
+- [x] Review whether additional issue forms or discussion guidance are needed before making the repo public
+- [x] Record any remaining GitHub policy gaps that require manual maintainer enforcement
 
 ## Target Files and Areas
 
@@ -94,13 +94,13 @@ Related tasks:
 
 The repository already has the core public-contribution scaffolding in progress on this branch. Contributor-facing documentation has been added, including a contribution guide, code of conduct, security policy, and a README section that explains the maintainer-curated contribution model. Structured issue templates and a pull request template have also been added under `.github/`.
 
-GitHub-side collaboration setup has started as well. An initial `.github/CODEOWNERS` file exists to support code-owner review requirements on protected branches, and a starter label set has already been created on GitHub to support issue triage and planning curation.
+GitHub-side collaboration setup has also been completed for the initial public-accessibility milestone. An initial `.github/CODEOWNERS` file exists to support code-owner review requirements on protected branches, a starter label set has been created on GitHub to support issue triage and planning curation, branch protections have been configured on `main` and `devel`, and the GitHub project metadata has been updated to reflect the maintainer-curated planning model.
 
 ### Blockers and Risks
 
 - Some GitHub policy goals still rely on maintainer discipline because they are not directly enforceable per branch by GitHub.
 - The repository can support code-owner review, but the current setup still depends on a single maintainer.
-- Public accessibility should ideally happen only after the new repository guidance documents are reviewed together for tone and clarity.
+- The final step to expose the work publicly is still an explicit maintainer action to change repo and project visibility.
 
 ## Validation Plan
 
@@ -130,12 +130,12 @@ Reference documents:
 
 ## Completion Criteria
 
-- [ ] Objective implemented
-- [ ] Tests added or updated
+- [x] Objective implemented
+- [x] Tests added or updated
 - [x] Documentation updated
 - [x] Roadmap status updated
 - [x] Blockers and follow-up work recorded
-- [ ] Review outcomes recorded
+- [x] Review outcomes recorded
 
 ## Exit Criteria
 
@@ -159,3 +159,4 @@ This task captures both repository-side documentation changes and GitHub-side co
 | Date | Status | Update |
 | --- | --- | --- |
 | 2026-04-01 | `in progress` | Task tracker created for the public-accessibility work and populated with the contributor docs, templates, code owner setup, and GitHub label workflow already added or configured. |
+| 2026-04-01 | `complete` | Completed the initial public-accessibility sweep, added repository governance and contribution templates, configured branch/code-owner protections and labels, prepared the GitHub project for public visibility, and linked the work to issue `#4`. |
