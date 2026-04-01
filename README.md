@@ -15,3 +15,11 @@ The objective of this project is to provide a F' to .NET adapter implementation 
 Additional documentation:
 - [Architecture and Design](./docs/Architecture.md) documentation.
 - [Implementation Roadmap](./docs/Implementation-Roadmap.md)
+
+## Contributing
+
+This project accepts public issues and pull requests, but planning and roadmap curation are maintainer-managed.
+
+- Use [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution expectations and issue workflow
+- Use [SECURITY.md](./SECURITY.md) to report security concerns privately
+- Use [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) for collaboration expectations

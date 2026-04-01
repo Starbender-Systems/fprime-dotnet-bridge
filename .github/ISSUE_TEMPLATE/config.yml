@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Architecture or Planning Question
+    url: https://github.com/Starbender-Systems/fprime-dotnet-bridge/issues/new
+    about: Use an issue when you want to discuss project direction, architecture, or implementation planning.

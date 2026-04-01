@@ -73,6 +73,21 @@ Deliverables:
 - Decision log or architecture addendum
 - Reduced ambiguity for downstream implementation tasks
 
+#### Task 0.3: Prepare GitHub for public accessibility
+
+- Prepare the repository for a maintainer-curated open source contribution model.
+- Add contributor-facing repository documentation such as contribution guidance, security reporting guidance, and community conduct expectations.
+- Add issue and pull request templates that support public intake while preserving maintainer control over planning and acceptance.
+- Configure initial GitHub collaboration workflow elements such as code owners, issue labels, and branch protection-compatible review expectations.
+
+Dependencies:
+- Task 0.1
+
+Deliverables:
+- Repository contribution and governance documentation
+- Initial issue and pull request templates
+- Initial GitHub collaboration and triage configuration
+
 ## Milestone 1: Contract and Protocol Definition
 
 ### Objective
@@ -487,7 +502,7 @@ These items should be addressed continuously rather than waiting for a single mi
 
 The intended near-term sequence is:
 
-1. Milestone 0.1 through 0.2
+1. Milestone 0.1 through 0.3
 2. Milestone 1.1 through 1.4
 3. Milestone 2.1, 2.2, 2.4, and 2.5
 4. Milestone 2.3, 2.6, and 2.7
@@ -503,6 +518,7 @@ The following task documents should be created first because they unlock the res
 
 - `Task 0.1: Establish repository layout and ownership boundaries`
 - `Task 0.2: Capture architecture and implementation feedback`
+- `Task 0.3: Prepare GitHub for public accessibility`
 - `Task-1.1: Define FPP Ports and Adapter Component Contract`
 - `Task-1.2: Specify Wire Envelope and Protocol Semantics`
 
