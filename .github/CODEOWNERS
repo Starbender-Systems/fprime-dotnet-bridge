@@ -1,0 +1,8 @@
+# Default owner for the repository
+* @alvahdean
+
+# Area-specific ownership
+docs/ @alvahdean
+src/bridge-adapter/ @alvahdean
+src/dotnet/ @alvahdean
+src/samples/ @alvahdean
